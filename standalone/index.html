@@ -60,19 +60,24 @@ Error generating stack: `+o.message+`
       </div>
     </noscript>
     <script>
-      window.onerror = function (msg, src, line, col) {
+      ;(function () {
         var r = document.getElementById('root')
-        if (r && !r.firstChild)
+        if (r)
           r.innerHTML =
-            '<div style="color:#f87171;font-family:monospace;padding:24px;white-space:pre-wrap">' +
-            'Startup error: ' +
-            String(msg) +
-            '\n@ line ' +
-            line +
-            ':' +
-            col +
-            '</div>'
-      }
+            '<div style="color:#a1a1aa;font-family:monospace;padding:24px">Loading the game…</div>'
+        window.onerror = function (msg, src, line, col) {
+          if (r)
+            r.innerHTML =
+              '<div style="color:#f87171;font-family:monospace;padding:24px;white-space:pre-wrap">' +
+              'Startup error: ' +
+              String(msg) +
+              '\n@ line ' +
+              line +
+              ':' +
+              col +
+              '</div>'
+        }
+      })()
     </script>
   </body>
 </html>
