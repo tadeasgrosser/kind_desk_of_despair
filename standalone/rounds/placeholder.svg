@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960">
+  <rect width="1600" height="960" fill="#0c0f14"/>
+  <text x="800" y="110" font-family="monospace" font-size="44" fill="#a3e635" text-anchor="middle">PLACEHOLDER ROUND</text>
+  <text x="800" y="160" font-family="monospace" font-size="24" fill="#71717a" text-anchor="middle">swap me in public/rounds/ + src/game/rounds.js</text>
+  <g font-family="monospace" font-size="40" fill="#e4e4e7">
+    <text x="200" y="340">a = 10</text>
+    <text x="200" y="420">b = 20</text>
+    <text x="200" y="500"><tspan fill="#e4e4e7">prumer = a + b / 2</tspan></text>
+    <text x="200" y="580">print("Prumer:", prumer)</text>
+  </g>
+  <rect x="470" y="460" width="470" height="60" fill="none" stroke="#ef4444" stroke-width="6" rx="12"/>
+  <text x="800" y="760" font-family="monospace" font-size="28" fill="#ef4444" text-anchor="middle">example red-marked bug: a + b / 2</text>
+  <text x="800" y="810" font-family="monospace" font-size="22" fill="#71717a" text-anchor="middle">default zone: x=0.3 y=0.42 w=0.4 h=0.16 (normalized 0..1)</text>
+</svg>

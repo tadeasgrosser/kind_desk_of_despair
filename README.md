@@ -9,6 +9,21 @@ Built with **Vite + React 18 + Tailwind CSS 4**.
 
 ## Run it
 
+### Option A — no install at all (double-click)
+
+A ready-to-run, self-contained build is committed at **`standalone/index.html`** (all JS/CSS
+inlined; images next to it in `standalone/rounds/`).
+
+1. Download the repo (**Code → Download ZIP**) and unzip it — or just save the
+   `standalone/` folder.
+2. Double-click `standalone/index.html`. That's it — no Node, no npm, no admin rights.
+3. Host in one tab, join in another tab of the same browser, as usual.
+
+Regenerate it after code changes with `npm run build:standalone`. When opened from a file,
+tabs communicate via a `localStorage` fallback if `BroadcastChannel` is unavailable.
+
+### Option B — dev mode
+
 ```bash
 npm install
 npm run dev        # open the printed URL in two tabs: one Host, one Player

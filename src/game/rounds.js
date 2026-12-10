@@ -4,7 +4,7 @@ export const ROUNDS = [
   {
     id: 'round-1',
     topic: 'int / float · division',
-    image: '/rounds/round-1.jpg',
+    image: './rounds/round-1.jpg',
     zones: [{ x: 0.3065, y: 0.1625, w: 0.077, h: 0.2067, label: 'b = 0' }],
     explanation:
       'b is set to 0 and then used as the divisor in a / b. Division by zero is not allowed for ints or floats, so Python crashes with ZeroDivisionError: division by zero.',
@@ -13,7 +13,7 @@ export const ROUNDS = [
   {
     id: 'round-2',
     topic: 'str / variables · NameError',
-    image: '/rounds/round-2.jpg',
+    image: './rounds/round-2.jpg',
     zones: [
       { x: 0.533, y: 0.535, w: 0.0565, h: 0.1383, label: 'c' },
       { x: 0.131, y: 0.2208, w: 0.0465, h: 0.125, label: 'b' },
@@ -25,7 +25,7 @@ export const ROUNDS = [
   {
     id: 'round-3',
     topic: 'for loop · indentation',
-    image: '/rounds/round-3.jpg',
+    image: './rounds/round-3.jpg',
     zones: [{ x: 0.027, y: 0.635, w: 0.135, h: 0.08, label: 'print(i)' }],
     explanation:
       'print(i) is not indented, so it is not inside the for loop. Python expects an indented block after the colon and raises IndentationError: expected an indented block.',
@@ -34,7 +34,7 @@ export const ROUNDS = [
   {
     id: 'round-4',
     topic: 'lists · average',
-    image: '/rounds/round-4.jpg',
+    image: './rounds/round-4.jpg',
     zones: [{ x: 0.7001, y: 0.4667, w: 0.07, h: 0.1616, label: '/ 2' }],
     explanation:
       'sum(znamky) / 2 divides by the fixed number 2, but the list has 3 grades. The "average" is wrong for any list whose length is not 2.',
@@ -43,7 +43,7 @@ export const ROUNDS = [
   {
     id: 'round-5',
     topic: 'if / elif / else · logic',
-    image: '/rounds/round-5.jpg',
+    image: './rounds/round-5.jpg',
     zones: [{ x: 0.354, y: 0.8667, w: 0.031, h: 0.0591, label: 'elif cislo > 0' }],
     explanation:
       'The last branch repeats cislo > 0, which was already handled by the first if. The number 0 matches none of the branches, so nothing is printed for it.',
@@ -52,7 +52,7 @@ export const ROUNDS = [
   {
     id: 'round-6',
     topic: 'if · comparison',
-    image: '/rounds/round-6.jpg',
+    image: './rounds/round-6.jpg',
     zones: [{ x: 0.4275, y: 0.5483, w: 0.0255, h: 0.0575, label: '180' }],
     explanation:
       'vek >= 180 treats you as an adult only from age 180. Adulthood starts at 18, so the comparison value is wrong. (The if line is also missing its colon.)',
@@ -61,7 +61,7 @@ export const ROUNDS = [
   {
     id: 'round-7',
     topic: 'while loop · infinite loop',
-    image: '/rounds/round-7.jpg',
+    image: './rounds/round-7.jpg',
     zones: [{ x: 0.596, y: 0.4567, w: 0.2935, h: 0.3041, label: 'while cislo <= 5' }],
     explanation:
       'The loop only prints cislo and never increases it, so the condition cislo <= 5 stays true forever — an infinite loop that never ends.',
@@ -70,7 +70,7 @@ export const ROUNDS = [
   {
     id: 'round-8',
     topic: 'float · operator precedence',
-    image: '/rounds/round-8.jpg',
+    image: './rounds/round-8.jpg',
     zones: [{ x: 0.3445, y: 0.465, w: 0.4125, h: 0.28, label: 'a + b / 2' }],
     explanation:
       'a + b / 2 is evaluated as a + (b / 2) because / binds tighter than +. For a = 10 and b = 20 that gives 20.0, not the average 15.0.',
@@ -81,7 +81,7 @@ export const ROUNDS = [
 export const PLACEHOLDER_ROUND = {
   id: 'placeholder',
   topic: 'any topic',
-  image: '/rounds/placeholder.svg',
+  image: './rounds/placeholder.svg',
   zones: [{ x: 0.3, y: 0.42, w: 0.4, h: 0.16, label: 'example bug zone' }],
   explanation: 'This is the placeholder round used while you prepare real screenshots.',
   fix: 'Swap this entry in src/game/rounds.js with your own image and zones.',
