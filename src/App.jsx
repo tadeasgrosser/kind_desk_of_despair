@@ -57,6 +57,10 @@ function Menu({ onHost, onJoin }) {
 
 function HostApp({ roomCode, onLeave }) {
   const { state, addBots, startQualifier, proceedToBracket, backToLobby } = useHostRoom({ roomCode })
+  const quickSolo = () => {
+    addBots(3)
+    startQualifier()
+  }
 
   if (state.phase === 'qualifier') return <HostQualifier state={state} />
   if (state.phase === 'leaderboard')
@@ -68,6 +72,7 @@ function HostApp({ roomCode, onLeave }) {
       roomCode={roomCode}
       onAddBots={addBots}
       onStart={startQualifier}
+      onQuickSolo={quickSolo}
       onLeave={onLeave}
     />
   )

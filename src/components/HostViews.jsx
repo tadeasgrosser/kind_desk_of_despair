@@ -6,7 +6,7 @@ import { useNow } from '../net/useGameRoom.js'
 import BugHuntImage from './BugHuntImage.jsx'
 import LeaderboardTable from './Leaderboard.jsx'
 
-export function HostLobby({ state, roomCode, onAddBots, onStart, onLeave }) {
+export function HostLobby({ state, roomCode, onAddBots, onStart, onQuickSolo, onLeave }) {
   const [showHelper, setShowHelper] = useState(false)
   const humans = state.players.filter((p) => !p.isBot)
   const bots = state.players.filter((p) => p.isBot)
@@ -76,7 +76,24 @@ export function HostLobby({ state, roomCode, onAddBots, onStart, onLeave }) {
             </li>
           ))}
         </ul>
+        {state.players.length === 0 && (
+          <div className="mt-4 rounded-xl bg-cyan-500/10 ring-1 ring-cyan-400/40 p-4 text-sm text-cyan-200">
+            <p className="font-bold">Testing solo?</p>
+            <p className="mt-1 text-cyan-100/80">
+              Hit <span className="font-bold">⚡ Quick Solo Test</span> below — it adds 3 bots and
+              starts the game instantly. To play yourself, open this page in a{' '}
+              <span className="font-bold">second tab</span> of this browser, type the room code
+              above, and join as a player.
+            </p>
+          </div>
+        )}
         <div className="mt-4 flex flex-wrap gap-3">
+          <button
+            onClick={onQuickSolo}
+            className="rounded-xl bg-cyan-500 hover:bg-cyan-400 px-4 py-2.5 text-sm font-black text-zinc-950 transition"
+          >
+            ⚡ Quick Solo Test
+          </button>
           <button
             onClick={() => onAddBots(3)}
             className="rounded-xl bg-zinc-700 hover:bg-zinc-600 px-4 py-2.5 text-sm font-bold transition"
