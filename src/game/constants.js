@@ -1,0 +1,11 @@
+export const ROUND_SECONDS = 15
+export const PENALTY_SECONDS = 3.0
+export const LOCKOUT_MS = 1500
+export const MAX_MISCLICKS = 3
+export const FEEDBACK_MS = 7000
+export const COUNTDOWN_MS = 3000
+export const QUALIFIER_ROUND_COUNT = 5
+export const CLICK_TOLERANCE = 0.04
+export const DNF_TIME = ROUND_SECONDS + MAX_MISCLICKS * PENALTY_SECONDS
+export const PLAYER_HEARTBEAT_MS = 3000
+export const PLAYER_TIMEOUT_MS = 12000
