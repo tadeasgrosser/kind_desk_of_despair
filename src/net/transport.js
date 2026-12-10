@@ -19,6 +19,15 @@ function createBroadcastChannelTransport(roomCode, onMessage) {
 }
 
 function createStorageTransport(roomCode, onMessage) {
+  let storage = null
+  try {
+    storage = window.localStorage
+  } catch {
+    storage = null
+  }
+  if (!storage) {
+    return { kind: 'none', send() {}, close() {} }
+  }
   const key = `pybug-hunt:${roomCode}`
   const sid = Math.random().toString(36).slice(2)
   const handler = (event) => {
@@ -35,7 +44,7 @@ function createStorageTransport(roomCode, onMessage) {
     kind: 'storage',
     send(message) {
       try {
-        window.localStorage.setItem(
+        storage.setItem(
           key,
           JSON.stringify({ ...message, _sid: sid, _n: `${Date.now()}_${Math.random()}` }),
         )

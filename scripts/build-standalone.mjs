@@ -9,7 +9,7 @@ html = html.replace(
   /<script type="module"[^>]*src="([^"]+)"[^>]*><\/script>/,
   (_, src) => {
     const js = readFileSync(`dist-standalone/${src.replace(/^\.\//, '')}`, 'utf8').replace(/<\/script/g, '<\\/script')
-    return `<script type="module">\n${js}\n</script>`
+    return `<script>\n${js}\n</script>`
   },
 )
 

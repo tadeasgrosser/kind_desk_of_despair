@@ -7,6 +7,26 @@
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <div style="color: #f87171; font-family: monospace; padding: 24px">
+        This game needs JavaScript enabled.
+      </div>
+    </noscript>
+    <script>
+      window.onerror = function (msg, src, line, col) {
+        var r = document.getElementById('root')
+        if (r && !r.firstChild)
+          r.innerHTML =
+            '<div style="color:#f87171;font-family:monospace;padding:24px;white-space:pre-wrap">' +
+            'Startup error: ' +
+            String(msg) +
+            '\n@ line ' +
+            line +
+            ':' +
+            col +
+            '</div>'
+      }
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
