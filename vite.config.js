@@ -6,6 +6,6 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   test: {
     environment: 'node',
-    include: ['src/tests/**/*.test.js'],
+    include: ['src/tests/**/*.test.{js,jsx}'],
   },
 })
